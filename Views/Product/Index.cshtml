@@ -1,0 +1,18 @@
+﻿@* Declare the model type: a list of Product objects *@
+@model List<What_Is_MVC.Models.Product>
+
+<h1>Product List</h1>
+
+<ul>
+    @* Loop through each product in the list *@
+    @foreach (var product in Model)
+    {
+        @* Display product details in a list item *@
+        <li>
+            <strong>@product.Name</strong> -
+            <span>@product.Category</span> -
+            <em>@product.Description</em> -
+            <b>@product.Price.ToString("C")</b> @* Formats price as currency *@
+        </li>
+    }
+</ul>
